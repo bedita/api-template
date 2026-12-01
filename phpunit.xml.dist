@@ -36,4 +36,7 @@
             <file>src/Console/Installer.php</file>
         </exclude>
     </source>
+    <extensions>
+        <bootstrap class="BEdita\Core\TestSuite\ObjectTypesRegistryExtension"/>
+    </extensions>
 </phpunit>
