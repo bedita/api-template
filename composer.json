@@ -21,8 +21,8 @@
         "dereuromark/cakephp-ide-helper": "^2.5.3",
         "josegonzalez/dotenv": "^4.0",
         "phpstan/extension-installer": "^1.0",
-        "phpstan/phpstan": "^1.10",
-        "phpstan/phpstan-deprecation-rules": "^1.0",
+        "phpstan/phpstan": "^2",
+        "phpstan/phpstan-deprecation-rules": "^2",
         "phpunit/phpunit": "^11.5 || ^12.1",
         "vimeo/psalm": "^6.14"
     },
